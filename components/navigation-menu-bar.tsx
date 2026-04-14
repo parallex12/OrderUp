@@ -68,7 +68,7 @@ export function NavigationMenuBar() {
               <Button
                 asChild
                 size="lg"
-                className="md:inline-flex h-12 bg-primary px-6 font-semibold text-white transition-transform duration-200 hover:scale-105"
+                className="hidden! md:inline-flex! h-12 bg-primary px-6 font-semibold text-white transition-transform duration-200 hover:scale-105"
               >
                 <Link href="/docs">{t("downloadApp")}</Link>
               </Button>
